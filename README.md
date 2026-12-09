@@ -12,23 +12,24 @@ in 72 hours, paid on completion.
 
 ## The playbook
 
-The angle is preview-first: build one reusable tap-to-call/booking
-template with the AI assistant, personalize it in minutes, and send
-buyers a preview they can already click instead of a promise. Three
-channels, one close each, sums locked at $250 + $150 + $100 = $500:
+The angle is emergency-trades phone preview: build one mobile
+tap-to-call template with the AI assistant, host each personalized
+preview free on Netlify Drop, and phone owner-operators who already
+answer their listed number around the clock. Two adjacent buyers,
+one close each, sums locked at $250 + $250 = $500:
 
-1. HVAC firms found on Google Maps whose site is dead or has no
-   tap-to-call, reached through their Facebook Page — $250 by Stripe
-   link only on approval.
-2. Med-spa clinics on Instagram that still book by phone/DM — a
-   booking-page mockup with free Calendly, $150 on approval.
-3. Payment-verified fixed-price page/bug jobs on Upwork posted under
-   an hour ago — $100, escrow released only when the fix works.
+1. Twelve 24-hour locksmith firms on Google Maps with strong reviews
+   and a dead or missing website — $250 by Stripe Payment Link only
+   after the page is live.
+2. Twelve 24-hour towing firms under the same filter, same template
+   and price, reached the same way.
+3. Two text bumps to every no-reply inside H16–60, same-day
+   delivery, payment collected on approval.
 
 Every step names the platform, the buyer and their pain, the
 deliverable, the price, and the exact outreach script. The internal
-duel that picked this angle over eleven others is in
-[DUEL.md](DUEL.md).
+duel that picked this angle over the previous version and eleven
+other mechanisms is in [DUEL.md](DUEL.md).
 
 ## How it works
 

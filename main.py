@@ -1,31 +1,32 @@
 """Write the 72-hour zero-capital $500 playbook to /output/entry.txt.
 
-Deterministic, standard library only. The text is the entry: a
-preview-first playbook that sells fixes buyers can already click,
-across three channels, for exactly $250 + $150 + $100 = $500.
+Deterministic, standard library only. The text is the entry: an
+emergency-trades phone-preview playbook that sells tap-to-call pages
+already built, to owner-operators who answer their listed number,
+for exactly $250 + $250 = $500.
 """
 
 import os
 
 TEXT = (
-    "$0 upfront. H0-3 AI builds one tap-to-call/booking template; "
-    "personalize in 5 min each.\n"
-    "1) H3-24 Google Maps 'HVAC repair Austin': 12 firms, 4.5+/100+ "
-    "reviews, dead site/no tap-to-call-missed $400 emergency calls. "
-    "Facebook Page each a preview: 'Hi [Name], [Firm] has 214 reviews but "
-    "your site won't load on mobile. Preview: [link]. Live today-$250 by "
-    "Stripe link only on approval. Want it?' Deliver live page; 1 "
-    "sale=$250.\n"
-    "2) H24-48 Instagram #AustinMedSpa: DM 20 clinics booking only by "
-    "phone/DM: 'Hi [Name], clients can't book [Clinic] after hours. "
-    "Mockup with treatments/prices+free Calendly: [link]. Live today, "
-    "$150 by Stripe link on approval. Switch it on?' Deliver "
-    "page+Calendly; 1 sale=$150.\n"
-    "3) H48-72 Upwork site owners: 10 payment-verified, fixed-price page/"
-    "bug jobs <1h old. Apply: 'Fixing [exact issue] today: $100 fixed, "
-    "AI-assisted, tested mobile+desktop, in 4 hours. Release escrow only "
-    "when it works.' Deliver fix; 1 job=$100.\n"
-    "$250+$150+$100=$500 by H72-no deposit, ads or audience."
+    "$0 upfront. AI builds a tap-to-call template, hosts previews "
+    "free on Netlify Drop, personalizes 3 min/firm.\n"
+    "1) H0-8 Google Maps '24-hour locksmith [city]': 12 owner-run "
+    "firms, 4.7+/200+ reviews, dead/no site-missed taps lose $150 "
+    "lockouts. Call listed number: 'Hi [Name], [Firm]'s 312 reviews "
+    "point to a dead link. Your tap-to-call page is built: [link]. "
+    "$250 by Stripe Payment Link only after it's live, $0 if you "
+    "pass. Text it?' Deliver page+van QR; 1 sale=$250.\n"
+    "2) H8-16 Google Maps '24-hour towing [city]': 12 owner-run "
+    "firms, same filter-stranded drivers tap first number that "
+    "loads. Call: 'Hi [Name], [Firm] has 428 reviews, no working "
+    "site. Your page is ready: [link]. $250 by Stripe Payment Link "
+    "after it's live, $0 if you pass. Send it?' Deliver page+truck "
+    "QR; 1 sale=$250.\n"
+    "3) H16-60 text no-replies twice: '[Name], [Firm]'s page stays "
+    "free till H60, then I delete it. Keep it for $250?' Deliver "
+    "same-day, collect on approval.\n"
+    "$250+$250=$500 by H72-no deposit, ads, audience, escrow wait."
 )
 
 

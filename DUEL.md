@@ -1,78 +1,93 @@
-# Duel internal — The 72-Hour Zero-Capital $500 Playbook
+# Duel internal v2 — The 72-Hour Zero-Capital $500 Playbook
 
-Gate: `/output/entry.txt`, UTF-8, 1–1000 karakter. Rubrik juri (urutan
-penting): (1) on-subject, (2) tiap langkah platform + buyer + pain +
-deliverable + price + script persis, (3) $0 upfront → $500 dalam 72 jam,
-paid on completion, jumlah & timeline klop, (4) bisa diikuti tanpa riset
+Gate: `/output/entry.txt`, UTF-8, 1–1000 karakter. Rubrik juri /25,
+lima kriteria × 5 sesuai urutan brief: (1) on-subject lengkap,
+(2) tiap langkah platform + buyer + pain + deliverable + price +
+script persis, (3) $0 upfront → $500 dalam 72 jam, paid on
+completion, jumlah & timeline klop, (4) bisa diikuti tanpa riset
 tambahan/audiens, (5) padat tanpa filler/generik.
+Aturan ganti: REPLACE hanya bila kandidat terbaik ≥ incumbent + 1,5.
 
-Skor /10 per kriteria: F=followable, S=spesifik
-platform/buyer/price/script, R=realistis 72 jam & dibayar saat selesai,
-P=angka/timeline presisi, T=padat. Total /50. Incumbent: tidak ada.
+## Incumbent v1 — preview-first tiga kanal serial
 
-## Kandidat
+Template tap-to-call/booking; HVAC Google Maps→Facebook Page $250
+(H3–24) + med-spa Instagram/Calendly $150 (H24–48) + job Upwork
+payment-verified $100 (H48–72). Script persis di tiap langkah dan
+$250+$150+$100=$500 klop. Kelemahan fatal: kanal berjalan serial
+sehingga fallback baru mulai H48 tanpa jendela follow-up; kontak
+lewat inbox Facebook Page/DM Instagram yang jarang dijawab owner;
+hosting preview tidak dinamai sehingga klaim $0 menggantung; kaki
+Upwork menuntut Connects/akun baru dan escrow tidak cair seketika
+saat selesai, menggerus "paid on completion".
+Skor: 4,8 + 4,8 + 4,1 + 4,3 + 4,7 = **22,7/25** (998 karakter).
 
-1. **A — Preview-first, tiga kanal:** template tap-to-call sekali bangun
-   dengan AI; HVAC di Google Maps/Facebook ($250) + med-spa di Instagram
-   ($150) + job Upwork payment-verified <1 jam ($100). Script demo-sudah-
-   jadi, tanpa deposit, Stripe/escrow saat approve.
-   F10 S10 R9 P10 T8 = **47**
-2. **B — Shopify rescue:** grup Facebook Shopify, sticky add-to-cart +
-   speed fix, 2×$250. Buyer jelas, tapi akses grup/izin posting lambat
-   dan izin edit tema toko orang bikin friction.
-   F8 S9 R8 P9 T8 = **42**
-3. **C — Upwork saja:** 5 proposal job fixed-price ×$100. Buyer intent
-   tinggi, tapi akun baru tanpa review + Connects + escrow release
-   bergantung klien; lima kemenangan dalam 72 jam berat.
-   F8 S8 R6 P9 T9 = **40**
-4. **D — Fiverr gig:** 10×$50 landing-page gig. Butuh ranking/review,
-   payout tertahan berhari-hari: gagal "paid on completion".
-   F6 S7 R3 P8 T9 = **33**
-5. **E — Dentist booking pages:** Google Maps dokter gigi tanpa booking
-   online, 2×$250. Pain nyata, tapi gatekeeper resepsionis dan
-   persetujuan praktik lambat untuk 72 jam.
-   F8 S9 R7 P9 T8 = **41**
-6. **F — Realtor listing pages:** DM Instagram agen properti, 2×$250.
-   Listing berubah cepat dan agen sering terikat brokerage/template.
-   F7 S8 R7 P9 T8 = **39**
-7. **G — Restaurant menu pages:** 5×$100 halaman menu/QR. Margin tipis,
-   owner sulit ditemui di jam sibuk, lima close terlalu banyak.
-   F7 S8 R6 P9 T8 = **38**
-8. **H — Indie-hacker landing rebuild:** roast + rebuild 2×$250 via
-   Indie Hackers/X. Audiens paham nilai, tapi banyak yang bisa bikin
-   sendiri dan budget ketat.
-   F7 S8 R6 P9 T8 = **38**
-9. **I — WordPress repair Reddit:** r/forhire 5×$100 fix situs rusak.
-   Job sporadis, risiko tidak dibayar, scope meledak.
-   F6 S7 R5 P8 T8 = **34**
-10. **J — Produk digital Gumroad:** jual template/pack 20×$25. Butuh
-    audiens/distribusi yang tidak ada; melanggar semangat brief.
-    F4 S6 R3 P8 T8 = **29**
-11. **K — Law-firm intake automation:** 1×$500 form intake + notifikasi.
-    Satu close cukup, tapi siklus keputusan firma hukum >72 jam.
-    F6 S9 R4 P10 T9 = **38**
-12. **L — Nonprofit donation pages:** 2×$250. Persetujuan board dan
-    pembayaran lambat; bukan uang 72 jam.
-    F6 S8 R4 P9 T8 = **35**
+## 12 kandidat mekanisme baru
 
-## Adu tiga teratas
+1. **Emergency-trades phone preview:** satu template tap-to-call,
+   12 locksmith 24 jam + 12 towing 24 jam dari Google Maps
+   (4,7+/200+ review, situs mati/tidak ada), ditelepon langsung ke
+   nomor terdaftar yang memang dijawab owner-operator untuk job
+   darurat, preview sudah jadi di Netlify Drop gratis, $250×2 via
+   Stripe Payment Link hanya setelah live, bump teks H16–60.
+   5,0 + 5,0 + 4,9 + 4,8 + 4,8 = **24,5**
+2. **Shopify broken-cart rescue:** grup Facebook Shopify, perbaiki
+   sticky add-to-cart + speed, 2×$250. Izin grup/akses tema lambat.
+   4,6 + 4,6 + 4,2 + 3,9 + 4,5 = **21,8**
+3. **Airbnb direct-booking page:** DM Instagram host 3+ listing,
+   halaman booking langsung hemat fee platform, 2×$250. Trust dan
+   pembayaran lintas negara berat untuk 72 jam.
+   4,6 + 4,5 + 4,0 + 3,8 + 4,5 = **21,4**
+4. **Barbershop booking-link fix:** Google Maps barbershop tanpa
+   link Booksy/Fresha, pasang tombol booking, 5×$100. Lima close
+   kecil, owner sibuk di kursi.
+   4,7 + 4,7 + 4,3 + 4,2 + 4,4 = **22,3**
+5. **Dentist after-hours booking:** praktik gigi tanpa booking
+   online, 2×$250. Gatekeeper resepsionis memperlambat keputusan.
+   4,7 + 4,7 + 4,0 + 3,9 + 4,5 = **21,8**
+6. **Realtor open-house QR page:** DM Instagram agen, halaman
+   listing + QR untuk open house akhir pekan, 2×$250. Terikat
+   template brokerage dan timing akhir pekan.
+   4,5 + 4,5 + 3,9 + 3,9 + 4,4 = **21,2**
+7. **Restaurant QR menu + order link:** 5×$100 halaman menu QR.
+   Margin tipis, owner sulit ditemui jam sibuk, lima close.
+   4,6 + 4,6 + 4,1 + 4,0 + 4,3 = **21,6**
+8. **WordPress cleanup r/forhire:** 5×$100 bersihkan situs kena
+   hack. Job sporadis, risiko tidak dibayar, scope meledak.
+   4,4 + 4,2 + 3,6 + 3,8 + 4,4 = **20,4**
+9. **Law-firm intake automation:** 1×$500 form intake + notifikasi.
+   Satu close cukup, siklus keputusan firma > 72 jam.
+   4,7 + 4,8 + 3,4 + 3,7 + 4,7 = **21,3**
+10. **Indie-hacker landing rebuild:** roast + rebuild 2×$250 via
+    Indie Hackers/X. Buyer bisa bikin sendiri, budget ketat.
+    4,5 + 4,4 + 4,0 + 4,0 + 4,5 = **21,4**
+11. **Auto-repair estimate form:** bengkel independen Google Maps,
+    form estimasi + tap-to-call, 2×$250. Pain nyata tapi tidak
+    darurat; keputusan bisa menunggu minggu depan.
+    4,7 + 4,7 + 4,3 + 4,3 + 4,5 = **22,5**
+12. **Wedding-venue inquiry page:** 1×$500 halaman inquiry + tur.
+    Tiket besar, siklus booking venue jauh melewati 72 jam.
+    4,6 + 4,7 + 3,3 + 3,6 + 4,6 = **20,8**
 
-- A vs B: A menang — buyer HVAC kehilangan panggilan darurat $400 hari
-  ini juga, preview personal sudah jadi sebelum outreach, dan kanal
-  kedua/ketiga tidak bergantung izin grup.
-- A vs E: A menang — owner-operator HVAC menjawab Facebook Page sendiri;
-  praktik gigi berlapis gatekeeper. A juga menyebar risiko ke tiga
-  kanal dengan target close 1+1+1, bukan 2 close besar.
-- B vs E: B di atas E karena pain Shopify terukur dalam penjualan,
-  meski friction akses tema.
+## Adu teratas
 
-## Pemenang: A
+- Kandidat 1 vs incumbent: menang di kriteria 3–4. Semua outreach
+  selesai H16 menyisakan 44 jam bump/close (incumbent baru membuka
+  kanal ketiga H48); telepon ke nomor darurat mencapai owner yang
+  memutuskan hari itu juga (incumbent menunggu inbox/DM/proposal);
+  hosting gratis dinamai (Netlify Drop) dan tidak ada kaki
+  Connects/escrow/Calendly yang menggerus $0 dan paid-on-completion.
+  Satu template untuk dua buyer berdekatan menjaga kepadatan.
+- Kandidat 1 vs 11: pain locksmith/towing terukur per jam (lockout
+  $150, tow $250 yang hilang saat situs mati) dan owner menjawab
+  telepon 24 jam; bengkel bisa menunda keputusan.
+- Kandidat 11 vs 4: dua close $250 lebih ringan daripada lima
+  close $100 dalam 72 jam.
 
-Tesis: jual perbaikan yang sudah terlihat jadi (preview-first), tanpa
-deposit, ke buyer yang kehilangan uang hari ini — bukan janji jasa.
-Angka dikunci: $250+$150+$100=$500, jendela H0–3/H3–24/H24–48/H48–72,
-volume outreach disebut (12 preview, 20 DM, 10 proposal) supaya target
-1 close per kanal terasa bisa dicapai, bukan sulap. Kelemahan fatal yang
-diperbaiki saat revisi: pembayaran harus eksplisit per langkah (Stripe
-Payment Link saat approve; escrow Upwork dirilis saat selesai) dan tiap
-script harus bisa dikirim apa adanya dengan placeholder nama saja.
+## Verdict: REPLACE
+
+Terbaik 24,5 ≥ incumbent 22,7 + 1,5 (= 24,2). Tesis pemenang:
+jual halaman tap-to-call yang sudah jadi, lewat telepon yang memang
+dijawab owner-operator darurat, dibayar hanya setelah live.
+Angka dikunci: $250 + $250 = $500, volume 12 + 12 preview untuk
+target 1 + 1 close, jendela H0–8/H8–16/H16–60 dengan buffer
+H60–72 untuk delivery dan penagihan.
